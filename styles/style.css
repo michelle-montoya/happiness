@@ -1,0 +1,984 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:wght@400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', sans-serif;
+}
+
+body {
+    font-family: Bebas Neue, Open Sans;
+    line-height: 1.6;
+    color: white;
+}
+
+header {
+    background: #f5cb00;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 50px;
+}
+
+.tipobot {
+    display: flex;
+    gap: 30px;
+}
+
+a {
+    color: black;
+    font-family: Bebas Neue;
+    font-size: 25px;
+    font-weight: 900;
+    text-decoration: none;
+}
+
+main {
+    display: flex;
+}
+
+.fahappy {
+    padding-top: 90px;
+    height: 900px;
+    margin-left: 200px;
+}
+
+.texto {
+    color: black;
+}
+
+.howh {
+    margin-top: 170px;
+    font-size: 130px;
+    font-weight: 500;
+    font-family: Bebas Neue;
+    line-height: 1;
+    margin-left: 300px;
+}
+
+.loremipsumdo {
+    font-weight: 300;
+    font-size: 24px;
+    font-family: Open Sans;
+    text-align: start;
+    margin-top:5px;
+    margin-left: 300px;
+}
+
+.read {
+    background: #f5cb00;
+    font-weight: 800;
+    font-size: 16px;
+    border: none;
+    margin-top: 30px;
+    width: 150px;
+    height: 60px;
+    margin-left: 300px;
+}
+
+.seccion-amarilla {
+    background-color: #f5cb00;
+    padding: 300px 0 100px;
+    display:flex;
+}
+
+.personas img{
+    margin-top: 100px;
+    width: 950px;
+}
+
+.happiness-section {
+    background-color: #e6e6e6;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    max-width: 1500px;
+    padding: 100px 100px;
+    margin: 0 auto;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    position: relative;
+    top: 200px;
+}
+
+.text-content h2 {
+    color: #ffcc00;
+    font-size: 75px;
+    font-weight:bold;
+    line-height: 1;
+    padding-left: 70px;
+    padding-top: 30px;
+}
+
+.text-content p {
+    color: #000;
+    font-size: 25px;
+    line-height: 1;
+    margin-bottom: 15px;
+    padding-left: 70px;
+    padding-top: 20px;
+}
+
+.text-content a {
+    text-decoration: none;
+    font-weight: bold;
+    color: #000;
+    margin-left: 70px;
+}
+
+.charts {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    padding-right: 20px;
+}
+
+.charts img {
+    width: 200px;
+    height: auto;
+}
+
+.amarillo-section {
+    background: #ffcc00;
+}
+
+.personas {
+    margin-top: 90px;
+    margin-left: -50px;
+}
+
+.we {
+    color: #000;
+    font-size: 130px;
+    font-family: bebas neue;
+    padding-left: 200px;
+    line-height: 1;
+    padding-top: 5px;
+    font-weight: 500;
+}
+
+.tempor {
+    color: black;
+    margin-left: 200px;
+    font-family: open sans;
+    font-size: 24px;
+    padding-top: 20px;
+    text-align: start;
+}
+
+.readmore {
+    background: #000;
+    color: white;
+    margin-left: 200px;
+    width: 150px;
+    height: 60px;
+    border: none;
+    margin-top: 40px;
+}
+
+.texto-gra {
+    margin-right: 500px;
+    margin-left: 100px;
+}
+
+.cuadro-flotante {
+    padding: 20px 600px;
+}
+
+.happiness {
+    background-color: #E6E6E6;
+    display: flex;
+    align-items: center;
+    max-width: 1800px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.imghappiness {
+    margin-left: 460px;
+}
+
+.happiness h2 {
+    font-family: bebas neue;
+    margin-left: 90px;
+    font-size: 130px;
+    font-weight: 500;
+    color: #F5CB00;
+}
+
+.happiness p {
+    font-size: 24px;
+    margin-left: 90px;
+    width: 500px;
+    color: #000;
+}
+
+.titulo-happiness button {
+    background-color: #000;
+    color: #fff;
+    border: none;
+    font-weight: bold;
+    margin-top: 20px;
+    margin-left: 90px;
+    width: 150px;
+    height: 60px;
+}
+
+.readmor {
+    background: #000;
+    color: white;
+    width: 160px;
+    height: 60px;
+    border: none;
+    margin-top: 20px;
+}
+
+.negro {
+    background: #000;
+    display:flex;
+    flex-direction: column;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.form-section {
+    background: #000;
+    color: #fff;
+    padding: 50px 80px;
+    margin-top: 50px;
+    margin-bottom: 50px;
+    border-radius: 8px;
+}
+
+.form-section h2 {
+    margin-bottom: 30px;
+    font-size: 24px;
+}
+
+.form-row {
+    display: grid;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background: transparent;
+    border: 2px solid #fff;
+    color: #fff;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #FFD700;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+.form-info {
+    margin-top: 25px;
+    font-size: 10px;
+    line-height: 1.6;
+    color: #ddd;
+}
+
+.newsletter-section {
+    padding: 20px;
+}
+
+.newsletter-section h1 {
+    color: #FFD700;
+    font-family: bebas neue;
+    font-size: 100px;
+    font-weight: 500;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.newsletter-section p {
+    color: #333;
+    font-family: open sans;
+    font-size: 24px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.subscribe-btn {
+    background: #000;
+    color: #fff;
+    padding: 15px 50px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.subscribe-btn:hover {
+    background: #333;
+    transform: translateY(-2px);
+}
+
+.submit-btn {
+    background: #FFD700;
+    color: #000;
+    padding: 12px 40px;
+    border: none;
+    font-size: 16px;
+    font-weight: 700;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: all 0.3s;
+}
+
+.submit-btn:hover {
+    background: #FFC700;
+    transform: translateY(-2px);
+}
+
+.success-message {
+    background: #4CAF50;
+    color: white;
+    padding: 15px;
+    margin-top: 20px;
+    border-radius: 4px;
+    display: none;
+    animation: slideIn 0.3s ease;
+}
+
+h4 {
+    text-align: center;
+    font-family: bebas neue;
+    font-weight: 500;
+    font-size: 60px;
+    color: darkgoldenrod;
+}
+
+h3 {
+    text-align: center;
+    font-family: open sans;
+    font-size: 24px;
+    
+}
+
+.famhappy {
+    margin:100px;
+}
+
+.readm {
+    background: darkgoldenrod;
+    color: white;
+    width: 160px;
+    height: 60px;
+    border: none;
+    margin-left: 1300px;
+    margin-bottom: 30px;
+}
+
+.ourte {
+    display: flex;
+}
+
+.felicidad {
+    margin-top: 150px;
+    margin-left: 300px;
+    margin-bottom: 150px;
+}
+
+.our {
+    color: #000;
+    font-family: bebas neue;
+    font-size: 80px;
+    font-weight: 800;
+    margin-left: 250px;
+    margin-top: 250px;
+}
+
+.adipiscinge {
+    color: #000;
+    margin-left: 250px;
+    text-align: start;
+    font-size: 24px;
+}
+
+.readmo {
+    background: darkgoldenrod;
+    color: white;
+    width: 160px;
+    height: 50px;
+    border: none;
+    margin-top: 20px;
+    margin-left: 250px;
+}
+
+.tryour {
+    display: flex;
+    background: #e6e6e6;
+}
+
+.tryo {
+    color: #000;
+    font-size: 130px;
+    font-weight: 500;
+    font-family: bebas neue;
+    margin-top: 100px;
+    margin-left: 400px;
+    line-height: 1;
+}
+
+.elit {
+    font-family: open sans;
+    text-align: start;
+    margin-left:400px;
+    color: #000;
+}
+
+.more {
+    background: darkgoldenrod;
+    color: white;
+    width: 150px;
+    height: 50px;
+    border: none;
+    margin-top: 20px;
+    margin-left: 400px;
+
+}
+
+.parehappy {
+    margin: 50px;
+}
+
+.gps {
+    background-color: #f5cb00;
+    display: flex;
+    flex-direction: column;
+}
+
+.conta {
+    text-align: center;
+    font-family: bebas neue;
+    font-size: 70px;
+    color: #000;
+    padding-top: 60px;
+}
+
+.lid {
+    color: #000;
+    font-size: 24px;
+    font-family: open sans;
+}
+
+.mapa {
+    width: 80%;
+    margin-left: 190px;
+}
+
+.contact {
+    background-color: #000;
+    color: white;
+    margin-top: 80px;
+    width: 100px;
+    height: 30px;
+    margin:30px 1300px
+
+}
+
+.ultimo {
+    background: #000;
+}
+
+.logoblanco{
+    margin-left: 100px;
+    margin-top: 50px;
+    width: 200px;
+}
+
+.text{
+    display: flex;
+    gap:50px;
+    color:#F5CB00;
+}
+
+.izqui{
+    flex-direction: column;
+    margin-left: 140px;
+}
+
+.dere{
+    flex-direction: column;
+}
+
+footer {
+    background: #000;
+    display:flex;
+    padding:20px
+}
+
+.copy{
+    color: #F5CB00;
+    margin-left: 140px;
+}
+
+.iconos{
+    margin-left: 800px;
+    align-items: center;
+}
+
+@media ( max-width: 1280px){
+    .fahappy{
+        height: 600px;
+        margin-left:10px;
+    }
+
+    .howh{
+        margin-left: 10px;
+        font-size:110px;
+    }
+
+    .loremipsumdo{
+        margin-left:10px;
+        font-size: 20px;
+    }
+    .read{
+        margin-left: 10px;
+    }
+
+    .personas img{
+        width:600px;
+        margin-left: 10px;
+    }
+
+    .we{
+        padding-left: 10px;
+        font-size: 100px;
+    }
+
+    .tempor{
+        margin-left: 10px;
+        font-size: 20px;
+    }
+
+    .readmore{
+        margin-left: 10px;
+    }
+
+    .cuadro-flotante{
+        padding:0;
+    }
+
+    .imghappiness{
+        margin-left: 290px;
+    }
+    
+    .readm{
+        margin-left: 550px;
+    }
+
+    .felicidad{
+        width:600px;
+        margin-left: 10px;
+    }
+
+    .tryo{
+        margin-left: 10px;
+        font-size: 100px;
+    }
+
+    .elit{
+        margin-left: 10px;
+        font-size: 20px;
+    }
+
+    .more{
+        margin-left:10px;
+    }
+
+    .parehappy{
+        width: 700px;
+        margin-left: 0;
+    }
+    .contact{
+        margin: 30px 600px;
+    }
+}
+
+@media (max-width: 1279px){
+    .fahappy{
+        height: 400px;
+        margin-left: 10px;
+        margin-top: 200px;
+    }
+    
+    .howh{
+        margin-left: 50px;
+    }
+
+    .loremipsumdo{
+        margin-left: 50px;
+    }
+
+    .read{
+        margin-left: 50px;
+    }
+
+    .happiness-section{
+        padding: 0;
+        width:100%;
+    }
+
+    .we{
+        padding-left: 10px;
+    }
+
+    .personas img{
+        width:600px;
+    }
+
+    .tempor{
+        margin-left: 10px;
+    }
+
+    .readmore{
+        margin-left: 10px;
+    }
+
+    .happiness{
+        display: block;
+    }
+
+    .cuadro-flotante{
+        padding: 0;
+    }
+
+    .felicidad{
+        margin-left: 100px;
+    }
+
+    .ourte{
+        display: block;
+    }
+
+    .readmo{
+        margin-bottom: 30px;
+    }
+
+    .tryour{
+        display: block;
+    }
+
+    .tryo{
+        margin-left: 100px;
+    }
+
+    .elit{
+        margin-left: 100px;
+    }
+
+    .more{
+        margin-left: 100px;
+    }
+
+    .mapa{
+        margin-left: 80px;
+    }
+
+    .readm{
+        margin-left: 400px;
+    }
+    .contact{
+        margin:10px 400px
+    }
+
+    .text-content h2{
+        padding-left: 10px;
+    }
+
+    .text-content p{
+        padding-left: 10px;
+    }
+
+    .text-content a{
+        margin-left: 10px;
+    }
+
+    .iconos{
+        margin-left:350px
+    }
+}
+
+@media (max-width: 920px){
+    header{
+        display: block;
+    }
+    main{
+        display:block;
+    }
+
+    .howh{
+        font-size:80px;
+    }
+
+    .loremipsumdo{
+        font-size: 10px;
+    }
+
+    .text-content p{
+        font-size: 10px;
+    }
+    
+    .read{
+        width: 90px;
+        height: 40px;
+    }
+    .happiness h2{
+        margin-left:10px;
+        font-size: 80px;
+    }
+
+    .happiness p{
+        font-size: 10px;
+        margin-left: 10px;
+    }
+
+    h3{
+        font-size: 10px;
+    }
+
+    .readm{
+        margin-left: 300px;
+    }
+
+    .felicidad{
+        margin-left: 10px;
+    }
+
+    .titulo-happiness button{
+        width:90px;
+        height: 40px;
+        margin-left:10px;
+    }
+    .happiness-section{
+        display:block;
+    }
+
+    .seccion-amarilla{
+        display:block;
+    }
+
+    .we{
+        font-size: 80px;
+    }
+
+    .tempor{
+        font-size: 10px;
+    }
+
+    .our{
+        margin-left:120px;
+    }
+
+    .adipiscinge{
+        margin-left:120px;
+        font-size: 10px;
+    }
+
+    .readmo{
+        margin-left: 120px;
+        width:90px;
+        height: 40px;
+    }
+
+    .imagenhappiness img{
+        width: 300px;
+    }
+
+    .tryo{
+        margin-left: 60px;
+        font-size: 80px;
+    }
+
+    .elit{
+        margin-left:60px;
+        font-size: 10px;
+    }
+
+    .more{
+        margin-left:60px;
+        width:90px;
+        height:40px;
+    }
+
+    .container{
+        display:block;
+    }
+    .newsletter-section h1{
+        font-size:80px;
+    }
+
+    .newsletter-section p{
+        font-size:10px
+    }
+
+    .lid{
+        font-size: 10px;
+    }
+}
+
+@media (max-width:768px){
+    .loremipsumdo{
+        font-size:24px;
+    }
+
+    .text-content p{
+        font-size:24px;
+    }
+
+    .tempor{
+        font-size:24px;
+    }
+
+    .personas img{
+        width:500px;
+    }
+
+    .happiness p{
+        font-size:24px;
+        margin-left: 0;
+        width: 200px;
+    }
+
+    .imghappiness{
+        margin-left: 150px;
+    }
+
+    h3{
+        font-size:24px;
+    }
+
+    .readm{
+        margin-left: 145px;
+    }
+
+    .felicidad{
+        width:200px;
+    }
+
+    .felicidad img{
+        width:400px
+    }
+    
+    .parehappy img{
+        width:400px;
+    }
+
+    .contact{
+        margin: 10px 170px;
+    }
+
+    .mapa{
+        margin-left:10px;
+    }
+
+    footer{
+        display:block;
+    }
+}
+
+@media (max-width:480px){
+    .tipobot{
+        display:block;
+    }
+
+    .fahappy{
+        width:300px;
+    }
+
+    .howh{
+        margin-left:0;
+    }
+
+    .loremipsumdo{
+        margin-left: 0;
+    }
+
+    .text-content h2{
+        padding-left: 0;
+        font-size: 60px;
+    }
+    .charts{
+        display:block;
+    }
+
+    .felicidad img{
+        width:300px
+    }
+
+    .personas img{
+        width:300px;
+    }
+
+    .imghappiness{
+        margin-left: 100px;
+    }
+
+    .parehappy{
+        width:300px;
+    }
+
+    .parehappy img{
+        width:300px;
+    }
+
+    .text{
+        display:block;
+    }
+
+    .izqui{
+        margin-left: 10px;
+    }
+
+    .dere{
+        margin-left: 10px;
+    }
+    
+    .copy{
+        margin-left: 10px;
+    }
+
+    .iconos{
+        margin-left:150px;
+    }
+
+    .contact{
+        margin:10px 126px;
+    }
+
+
+
+}
